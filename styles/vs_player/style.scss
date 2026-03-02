@@ -1,0 +1,101 @@
+@import "../reset";
+@import "../design";
+@import "../mixins";
+
+body {
+  @include flex(column, start, center);
+  padding: 24px;
+}
+
+header {
+  width: 100%;
+  margin-bottom: 64px;
+  @include flex(row, space-between, center);
+  .icons {
+    img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  button {
+    @include flex();
+    width: 140px;
+    height: 52px;
+    border-radius: 10px;
+    background-color: $semi-dark-navy;
+    box-shadow: 0 -4px 0 0 #10212a inset;
+    border: 0;
+    gap: 12px;
+    font-family: "Outfit", sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1px;
+    color: $silver;
+  }
+
+  svg:hover {
+    cursor: pointer;
+  }
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+
+  .play-box {
+    width: 96px;
+    height: 96px;
+    border-radius: 10px;
+    box-shadow: 0 -8px 0 0 #10212a inset;
+    background-color: $semi-dark-navy;
+    @include flex();
+
+    &:hover {
+      cursor: pointer;
+    }
+
+    img {
+      width: 40px;
+      height: 40px;
+    }
+  }
+}
+
+footer {
+    width: 100%;
+  @include flex(row, space-between);
+
+  .footer-cont {
+    width: 96px;
+    height: 64px;
+    text-align: center;
+    padding-top: 12px;
+    border-radius: 10px;
+    
+    p {
+        color: $dark-navy;
+    }
+
+    h3 {
+        color: $dark-navy;
+    }
+  }
+
+  .Xwin {
+    background-color: $light-blue;
+  }
+
+  .ties {
+    background-color: $silver;
+  }
+
+  .Owin {
+    background-color: $light-yellow;
+  }
+}

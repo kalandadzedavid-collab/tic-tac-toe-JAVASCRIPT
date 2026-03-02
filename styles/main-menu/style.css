@@ -1,0 +1,319 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #a8bfc9;
+  font-feature-settings: "liga" off, "clig" off;
+}
+
+h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #a8bfc9;
+  font-feature-settings: "liga" off, "clig" off;
+}
+
+h4 {
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1.25px;
+  text-transform: uppercase;
+  color: #a8bfc9;
+  font-feature-settings: "liga" off, "clig" off;
+}
+
+h5 {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #a8bfc9;
+  font-feature-settings: "liga" off, "clig" off;
+}
+
+p {
+  font-family: "Outfit", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.875px;
+  color: #a8bfc9;
+  font-feature-settings: "liga" off, "clig" off;
+}
+
+.button1,
+.secondaryButton1,
+.button2,
+.secondaryButton2 {
+  border-radius: 15px;
+  background: #f2b137;
+  box-shadow: 0 -8px 0 0 #cc8b13 inset;
+  border: 0;
+  text-align: center;
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1.25px;
+  color: #1a2a33;
+  padding-bottom: 8px;
+}
+.button1:hover,
+.secondaryButton1:hover,
+.button2:hover,
+.secondaryButton2:hover {
+  background: #ffc860;
+  cursor: pointer;
+}
+
+.secondaryButton1 {
+  font-size: 16px;
+}
+
+.button2 {
+  background: #31c3bd;
+  box-shadow: 0 -8px 0 0 #118c87 inset;
+}
+.button2:hover {
+  background: #65e9e4;
+  cursor: pointer;
+}
+
+.secondaryButton2 {
+  font-size: 16px;
+  background: #a8bfc9;
+  box-shadow: 0 -4px 0 0 #6b8997 inset;
+}
+.secondaryButton2:hover {
+  background: #dbe8ed;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+  background-color: #1a2a33;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  h5 {
+    font-size: 16px !important;
+  }
+}
+h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #a8bfc9;
+  font-feature-settings: "liga" off, "clig" off;
+}
+
+h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #a8bfc9;
+  font-feature-settings: "liga" off, "clig" off;
+}
+
+h4 {
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1.25px;
+  text-transform: uppercase;
+  color: #a8bfc9;
+  font-feature-settings: "liga" off, "clig" off;
+}
+
+h5 {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #a8bfc9;
+  font-feature-settings: "liga" off, "clig" off;
+}
+
+p {
+  font-family: "Outfit", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.875px;
+  color: #a8bfc9;
+  font-feature-settings: "liga" off, "clig" off;
+}
+
+.button1,
+.secondaryButton1,
+.button2,
+.secondaryButton2 {
+  border-radius: 15px;
+  background: #f2b137;
+  box-shadow: 0 -8px 0 0 #cc8b13 inset;
+  border: 0;
+  text-align: center;
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1.25px;
+  color: #1a2a33;
+  padding-bottom: 8px;
+}
+.button1:hover,
+.secondaryButton1:hover,
+.button2:hover,
+.secondaryButton2:hover {
+  background: #ffc860;
+  cursor: pointer;
+}
+
+.secondaryButton1 {
+  font-size: 16px;
+}
+
+.button2 {
+  background: #31c3bd;
+  box-shadow: 0 -8px 0 0 #118c87 inset;
+}
+.button2:hover {
+  background: #65e9e4;
+  cursor: pointer;
+}
+
+.secondaryButton2 {
+  font-size: 16px;
+  background: #a8bfc9;
+  box-shadow: 0 -4px 0 0 #6b8997 inset;
+}
+.secondaryButton2:hover {
+  background: #dbe8ed;
+}
+
+body {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+main .icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+main .icons img {
+  width: 32px;
+  height: 32px;
+}
+main .pick-side {
+  padding: 24px;
+  background-color: #1f3641;
+  border-radius: 15px;
+  box-shadow: 0 -8px 0 0 #10212a inset;
+  text-align: center;
+}
+main .pick-side h5 {
+  margin-bottom: 24px;
+}
+main .icon-side {
+  width: 279px;
+  height: 72px;
+  border-radius: 10px;
+  background-color: #1a2a33;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: 17px;
+  position: relative;
+}
+main .icon-side svg {
+  position: relative;
+  z-index: 1;
+}
+main .icon-side svg:hover {
+  cursor: pointer;
+}
+main .icon-side .chosen-side {
+  width: 131.985px;
+  height: 54px;
+  border-radius: 10px;
+  background-color: #1f3641;
+  border: 0;
+  position: absolute;
+}
+main .newgame-buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+main .newgame-buttons button {
+  width: 327px;
+  height: 56px;
+}
+
+.positionX {
+  top: 9px;
+  left: 8px;
+}
+
+.positionO {
+  top: 9px;
+  right: 8px;
+}/*# sourceMappingURL=style.css.map */

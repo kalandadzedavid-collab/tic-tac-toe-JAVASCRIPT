@@ -1,0 +1,80 @@
+@import "../reset";
+@import "../design";
+@import "../mixins";
+
+body {
+  @include flex();
+}
+main {
+  @include flex(column);
+  gap: 32px;
+  .icons {
+    @include flex();
+    gap: 10px;
+    img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  .pick-side {
+    padding: 24px;
+    background-color: $semi-dark-navy;
+    border-radius: 15px;
+    box-shadow: 0 -8px 0 0 #10212a inset;
+    text-align: center;
+
+    h5 {
+      margin-bottom: 24px;
+    }
+  }
+
+  .icon-side {
+    width: 279px;
+    height: 72px;
+    border-radius: 10px;
+    background-color: $dark-navy;
+    @include flex(row, space-around);
+    margin-bottom: 17px;
+    position: relative;
+
+    svg {
+      position: relative;
+      z-index: 1;
+      
+
+      &:hover {
+        cursor: pointer;
+      }
+    }
+
+    .chosen-side {
+      width: 131.985px;
+      height: 54px;
+      border-radius: 10px;
+      background-color: $semi-dark-navy;
+      border: 0;
+      position: absolute;
+    }
+  }
+
+  .newgame-buttons {
+    @include flex(column);
+    gap: 20px;
+
+    button {
+      width: 327px;
+      height: 56px;
+    }
+  }
+}
+
+.positionX {
+  top: 9px;
+  left: 8px;
+}
+
+.positionO {
+    top: 9px;
+    right: 8px;
+}

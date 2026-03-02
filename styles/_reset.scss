@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+@import "./design";
+@import "./mixins";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+  background-color: $dark-navy;
+}
+
+.hidden {
+  display: none;
+}
+
+@include responsive() {
+  h5 {
+    font-size: 16px !important;
+  }
+}
