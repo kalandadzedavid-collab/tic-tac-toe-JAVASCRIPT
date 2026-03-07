@@ -12,6 +12,9 @@ header {
   margin-bottom: 64px;
   @include flex(row, space-between, center);
   .icons {
+    &:hover{
+      cursor: pointer;
+    }
     img {
       width: 32px;
       height: 32px;
@@ -39,6 +42,33 @@ header {
   svg:hover {
     cursor: pointer;
   }
+
+  @include desktopResponsive() {
+    @include flex();
+    gap: 85px;
+
+    .icons {
+      img {
+        width: 31.741px;
+        height: 31.741px;
+      }
+    }
+
+    button {
+      width: 140px;
+      height: 52px;
+
+      svg {
+        width: 20px;
+        height: 20px;
+      }
+    }
+
+    svg {
+      width: 52px;
+      height: 52px;
+    }
+  }
 }
 
 main {
@@ -64,11 +94,25 @@ main {
       width: 40px;
       height: 40px;
     }
+
+    @include desktopResponsive() {
+      width: 140px;
+      height: 140px;
+
+      img {
+        width: 63.463px;
+        height: 63.463px;
+      }
+    }
+  }
+
+  @include desktopResponsive() {
+    margin-bottom: 64px;
   }
 }
 
 footer {
-    width: 100%;
+  width: 100%;
   @include flex(row, space-between);
 
   .footer-cont {
@@ -77,13 +121,13 @@ footer {
     text-align: center;
     padding-top: 12px;
     border-radius: 10px;
-    
+
     p {
-        color: $dark-navy;
+      color: $dark-navy;
     }
 
     h3 {
-        color: $dark-navy;
+      color: $dark-navy;
     }
   }
 
@@ -97,5 +141,71 @@ footer {
 
   .Owin {
     background-color: $light-yellow;
+  }
+
+  @include desktopResponsive() {
+    @include flex();
+    gap: 19px;
+
+    .footer-cont {
+      width: 140px;
+      height: 72px;
+    }
+  }
+}
+
+.gameOverModal {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  @include flex();
+
+  .displayModal {
+    width: 100%;
+    background-color: $semi-dark-navy;
+    padding: 40px 48px;
+    text-align: center;
+    @include flex(column);
+    gap: 20px;
+
+    h2 {
+      @include flex();
+      gap: 24px;
+    }
+
+    .OwinFinal {
+      color: $light-yellow;
+    }
+
+    .XwinFinal {
+      color: $light-blue;
+    }
+
+    .modalBtns {
+      @include flex();
+      gap: 16px;
+
+      button {
+        padding: 15px 16px;
+      }
+    }
+
+    @include responsive {
+      h5 {
+        font-size: 14px;
+      }
+      h2 {
+        font-size: 24px;
+        @include flex();
+        gap: 8px;
+        img {
+          width: 30px;
+        }
+      }
+    }
   }
 }

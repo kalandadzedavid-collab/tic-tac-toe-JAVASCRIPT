@@ -119,7 +119,7 @@ body {
 }
 
 .hidden {
-  display: none;
+  display: none !important;
 }
 
 @media (max-width: 767px) {
@@ -250,6 +250,9 @@ header {
   justify-content: space-between;
   align-items: center;
 }
+header .icons:hover {
+  cursor: pointer;
+}
 header .icons img {
   width: 32px;
   height: 32px;
@@ -277,6 +280,31 @@ header button {
 header svg:hover {
   cursor: pointer;
 }
+@media (min-width: 768px) {
+  header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 85px;
+  }
+  header .icons img {
+    width: 31.741px;
+    height: 31.741px;
+  }
+  header button {
+    width: 140px;
+    height: 52px;
+  }
+  header button svg {
+    width: 20px;
+    height: 20px;
+  }
+  header svg {
+    width: 52px;
+    height: 52px;
+  }
+}
 
 main {
   display: grid;
@@ -302,6 +330,21 @@ main .play-box:hover {
 main .play-box img {
   width: 40px;
   height: 40px;
+}
+@media (min-width: 768px) {
+  main .play-box {
+    width: 140px;
+    height: 140px;
+  }
+  main .play-box img {
+    width: 63.463px;
+    height: 63.463px;
+  }
+}
+@media (min-width: 768px) {
+  main {
+    margin-bottom: 64px;
+  }
 }
 
 footer {
@@ -332,4 +375,81 @@ footer .ties {
 }
 footer .Owin {
   background-color: #f2b137;
+}
+@media (min-width: 768px) {
+  footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 19px;
+  }
+  footer .footer-cont {
+    width: 140px;
+    height: 72px;
+  }
+}
+
+.gameOverModal {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.gameOverModal .displayModal {
+  width: 100%;
+  background-color: #1f3641;
+  padding: 40px 48px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.gameOverModal .displayModal h2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+.gameOverModal .displayModal .OwinFinal {
+  color: #f2b137;
+}
+.gameOverModal .displayModal .XwinFinal {
+  color: #31c3bd;
+}
+.gameOverModal .displayModal .modalBtns {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+.gameOverModal .displayModal .modalBtns button {
+  padding: 15px 16px;
+}
+@media (max-width: 767px) {
+  .gameOverModal .displayModal h5 {
+    font-size: 14px;
+  }
+  .gameOverModal .displayModal h2 {
+    font-size: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+  .gameOverModal .displayModal h2 img {
+    width: 30px;
+  }
 }/*# sourceMappingURL=style.css.map */

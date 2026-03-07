@@ -27,6 +27,10 @@ main {
     h5 {
       margin-bottom: 24px;
     }
+
+    @include desktopResponsive(){
+      padding-bottom: 30px;
+    }
   }
 
   .icon-side {
@@ -41,7 +45,6 @@ main {
     svg {
       position: relative;
       z-index: 1;
-      
 
       &:hover {
         cursor: pointer;
@@ -55,6 +58,16 @@ main {
       background-color: $semi-dark-navy;
       border: 0;
       position: absolute;
+    }
+
+    @include desktopResponsive() {
+      width: 412px;
+      height: 72px;
+
+      .chosen-side {
+        width: 198px;
+        height: 54px;
+      }
     }
   }
 
@@ -75,6 +88,6 @@ main {
 }
 
 .positionO {
-    top: 9px;
-    right: 8px;
+  top: 9px;
+  right: 8px;
 }

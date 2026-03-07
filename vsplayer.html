@@ -15,7 +15,7 @@
       </div>
 
       <button>
-        <svg
+        <svg class="turnIcons x"
           xmlns="http://www.w3.org/2000/svg"
           width="16"
           height="16"
@@ -31,7 +31,7 @@
         </svg>
 
         <svg
-          class="hidden"
+          class="turnIcons o hidden"
           xmlns="http://www.w3.org/2000/svg"
           width="16"
           height="16"
@@ -50,6 +50,7 @@
       </button>
 
       <svg
+        class="resetGame"
         xmlns="http://www.w3.org/2000/svg"
         width="40"
         height="40"
@@ -102,9 +103,7 @@
       </svg>
     </header>
     <main>
-      <div id="1" class="play-box">
-        
-      </div>
+      <div id="1" class="play-box"></div>
       <div id="2" class="play-box"></div>
       <div id="3" class="play-box"></div>
       <div id="4" class="play-box"></div>
@@ -122,7 +121,7 @@
 
       <div class="footer-cont ties">
         <p>TIES</p>
-        <h3>32</h3>
+        <h3 class="draws">0</h3>
       </div>
 
       <div class="footer-cont Owin">
@@ -130,5 +129,23 @@
         <h3 class="Oscore">0</h3>
       </div>
     </footer>
+
+    <section class="gameOverModal hidden">
+      <div class="displayModal">
+        <h5>PLAYER <span class="whoWon"></span> WINS!</h5>
+        <h2 class="OwinFinal hidden">
+          <img src="./assets/icon-o.svg" alt="" /> TAKES THE ROUND
+        </h2>
+        <h2 class="XwinFinal hidden">
+          <img src="./assets/icon-x.svg" alt="" /> TAKES THE ROUND
+        </h2>
+        <h2 class="tiedFinal hidden">ROUND TIED</h2>
+
+        <div class="modalBtns">
+          <button class="secondaryButton2 quitBtn">QUIT</button>
+          <button class="secondaryButton1 nextround">NEXT ROUND</button>
+        </div>
+      </div>
+    </section>
   </body>
 </html>
