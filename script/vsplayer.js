@@ -86,6 +86,7 @@ playDivs.forEach((div) => {
         clicks++;
         div.classList.add("selectedWindow");
         xArray.push(div.id);
+        let xWon = false;
         for (let i = 0; i < winCondition.length; i++) {
           if (
             xArray.includes(winCondition[i][0]) &&
@@ -103,38 +104,43 @@ playDivs.forEach((div) => {
             }
 
             xModalWin.classList.remove("hidden");
-              drawModal.classList.add("hidden");
+            drawModal.classList.add("hidden");
+            xWon = true;
             break;
-          } else if (clicks === 9) {
-            for (let i = 0; i < xDoubleWins.length; i++) {
-              if (
-                xArray.includes(xDoubleWins[i][0]) &&
-                xArray.includes(xDoubleWins[i][1]) &&
-                xArray.includes(xDoubleWins[i][2]) &&
-                xArray.includes(xDoubleWins[i][3]) &&
-                xArray.includes(xDoubleWins[i][4])
-              ) {
-                xVictory++;
-                document.querySelector(".Xscore").textContent = xVictory;
-                gameOverModal.classList.remove("hidden");
-                drawModal.classList.add("hidden");
-                if (selectedSide === "x") {
-                  whoWonSpan.textContent = 1;
-                } else {
-                  whoWonSpan.textContent = 2;
-                }
+          }
+        }
 
-                xModalWin.classList.remove("hidden");
-
-                break;
+        if (!xWon && clicks === 9) {
+          let xDoubleWinFound = false;
+          for (let i = 0; i < xDoubleWins.length; i++) {
+            if (
+              xArray.includes(xDoubleWins[i][0]) &&
+              xArray.includes(xDoubleWins[i][1]) &&
+              xArray.includes(xDoubleWins[i][2]) &&
+              xArray.includes(xDoubleWins[i][3]) &&
+              xArray.includes(xDoubleWins[i][4])
+            ) {
+              xVictory++;
+              document.querySelector(".Xscore").textContent = xVictory;
+              gameOverModal.classList.remove("hidden");
+              drawModal.classList.add("hidden");
+              if (selectedSide === "x") {
+                whoWonSpan.textContent = 1;
               } else {
-                draws++;
-                drawScore.textContent = draws;
-                gameOverModal.classList.remove("hidden");
-                drawModal.classList.remove("hidden");
-                break;
+                whoWonSpan.textContent = 2;
               }
+
+              xModalWin.classList.remove("hidden");
+              xDoubleWinFound = true;
+              break;
             }
+          }
+
+          if (!xDoubleWinFound) {
+            draws++;
+            drawScore.textContent = draws;
+            gameOverModal.classList.remove("hidden");
+            drawModal.classList.remove("hidden");
           }
         }
       } else {
